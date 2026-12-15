@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Study Review attempt",
+  "description": "One question-attempt JSONL line exported by a rendered practice page. The same attempts/*.jsonl file may also contain review-self-rating lines; see rating.schema.json.",
+  "type": "object",
+  "required": ["schemaVersion", "questionId", "score", "submittedAt"],
+  "additionalProperties": true,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "questionId": { "type": "string" },
+    "score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "submittedAt": { "type": "string", "format": "date-time" },
+    "paperId": { "type": "string" },
+    "topic": { "type": "string" },
+    "type": { "enum": ["single", "multiple", "truefalse", "short"] },
+    "confidence": { "enum": ["low", "medium", "high"] },
+    "durationSec": { "type": "number", "minimum": 0 },
+    "selected": {
+      "type": "array",
+      "items": { "type": "integer", "minimum": 0 }
+    },
+    "answerText": { "type": "string" }
+  }
+}

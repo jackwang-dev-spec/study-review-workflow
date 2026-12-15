@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Study Review self rating",
+  "description": "One review-self-rating JSONL line: the learner's 1–5 understanding rating for a chunk's lecture. Stored alongside question attempts in attempts/*.jsonl.",
+  "type": "object",
+  "required": ["schemaVersion", "kind", "paperId", "rating", "submittedAt"],
+  "additionalProperties": true,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "const": "review-self-rating" },
+    "paperId": { "type": "string", "minLength": 1 },
+    "rating": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "note": { "type": "string" },
+    "submittedAt": { "type": "string", "format": "date-time" }
+  }
+}

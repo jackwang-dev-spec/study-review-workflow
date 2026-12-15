@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Local study data: course PDFs, slides, attempts, generated reviews
+review/

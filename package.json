@@ -1,0 +1,17 @@
+{
+  "name": "study-review-workflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn study materials into 30-minute lessons, interactive practice, recorded attempts, and an adaptive final practice paper.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "demo:quiz:01": "node skills/study-review/scripts/render-quiz.mjs examples/demo/chunks/01/quiz.json --out examples/demo/rendered/01-quiz.html",
+    "demo:quiz:02": "node skills/study-review/scripts/render-quiz.mjs examples/demo/chunks/02/quiz.json --out examples/demo/rendered/02-quiz.html",
+    "demo:final": "node skills/study-review/scripts/build-final.mjs --syllabus examples/demo/syllabus.json --attempts examples/demo/attempts --minutes 30 --count 7 --now 2026-12-15T09:00:00+08:00 --out examples/demo/final/final-paper.json",
+    "demo:render": "node skills/study-review/scripts/render-quiz.mjs examples/demo/final/final-paper.json --out examples/demo/final/final-practice.html"
+  }
+}

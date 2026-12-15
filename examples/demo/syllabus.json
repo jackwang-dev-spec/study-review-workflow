@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "title": "概率论 · 条件概率与贝叶斯公式（示例）",
+  "chunkMinutes": 30,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "条件概率与贝叶斯公式（示例讲义）",
+      "path": "sources/lecture.md"
+    }
+  ],
+  "topics": [
+    {
+      "id": "T1",
+      "title": "条件概率",
+      "importance": 3,
+      "prerequisites": [],
+      "sourceRefs": ["S1 §1"]
+    },
+    {
+      "id": "T2",
+      "title": "乘法公式与全概率公式",
+      "importance": 3,
+      "prerequisites": ["T1"],
+      "sourceRefs": ["S1 §2"]
+    },
+    {
+      "id": "T3",
+      "title": "贝叶斯公式与序贯更新",
+      "importance": 3,
+      "prerequisites": ["T1", "T2"],
+      "sourceRefs": ["S1 §3"]
+    },
+    {
+      "id": "T4",
+      "title": "基率忽视与条件概率误区",
+      "importance": 2,
+      "prerequisites": ["T3"],
+      "sourceRefs": ["S1 §4"]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "01",
+      "title": "条件概率、乘法公式与全概率公式",
+      "topics": ["T1", "T2"],
+      "estimatedMinutes": 30,
+      "lecture": "chunks/01/lecture.md",
+      "quiz": "chunks/01/quiz.json"
+    },
+    {
+      "id": "02",
+      "title": "贝叶斯公式与基率思维",
+      "topics": ["T3", "T4"],
+      "estimatedMinutes": 30,
+      "lecture": "chunks/02/lecture.md",
+      "quiz": "chunks/02/quiz.json"
+    }
+  ]
+}
